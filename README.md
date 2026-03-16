@@ -1,4 +1,4 @@
-# Healthcare Medallion Capstone (Airflow + Snowflake)
+# Healthcare Medallion Capstone (Airflow + Snowflake + Docker)
 
 End-to-end ETL pipeline for Healthcare analytics following Bronze -> Silver -> Gold Medallion architecture with idempotent orchestration, SCD Type 2, daily summary reporting, and analytics-ready star schema.
 
